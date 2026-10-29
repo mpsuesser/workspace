@@ -191,6 +191,7 @@
   },
   "experimental": {
     "disable_paste_summary": true,
+    "image_generate": true,
   },
   "websearch": {
     "provider": "random"
