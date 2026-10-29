@@ -86,3 +86,6 @@ dotconfig/raycast/ai/
 
 # Temporary
 tmp/
+
+# Claude Code user settings (autoMode describes private projects)
+dotconfig/claude/settings.json
