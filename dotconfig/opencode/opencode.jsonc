@@ -35,36 +35,20 @@
   ],
   "mcp": {
     "servers": {
-      "github": {
-        "type": "local",
-        "command": [
-          "/bin/sh",
-          "-c",
-          "export GITHUB_PERSONAL_ACCESS_TOKEN=\"$(/opt/homebrew/bin/gh auth token)\"; exec /opt/homebrew/bin/github-mcp-server stdio --tools search_repositories --read-only",
-        ],
-      },
-      "curationspace-admin-dev": {
-        "type": "remote",
-        "url": "https://admin-mcp-dev.curation.space/mcp",
-        "protocol": "2026-07-28",
-        "oauth": false,
-        "codemode": false,
-        "headers": {
-          "Authorization": "Bearer {file:/Users/m/.local/share/curationspace/credentials/admin-dev-marc-opencode-20261015-7707ac4934b5.token}"
-        }
-      },
       "executor": {
         "type": "remote",
         "url": "https://mcp.executor.sh/mcp"
       },
-    },
-    "paper": {
-      "type": "local",
-      "command": [
-        "/Users/m/.paper/bin/paper",
-        "mcp"
-      ],
-      "enabled": true
+      "browse": {
+        "type": "local",
+        "command": [
+          "/Users/m/.local/bin/browse",
+          "mcp"
+        ],
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      },
     },
   },
   "permissions": [
@@ -80,6 +64,11 @@
       "repository": "foldkit/foldkit",
       "branch": "main",
       "description": "Foldkit full source code",
+    },
+    "effect-ui": {
+      "repository": "Effect-TS/ui",
+      "branch": "main",
+      "description": "Effect UI full source code, the successor to Foldkit 0.x",
     },
     "alchemy": {
       "repository": "alchemy-run/alchemy-effect",
