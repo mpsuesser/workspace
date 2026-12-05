@@ -15,7 +15,7 @@ public struct Target: Identifiable, Equatable, Sendable {
     public static let all: [Target] = [
         .init(keyCode: 12, legend: "Q", name: "Ghostty", bundleID: "com.mitchellh.ghostty", assetName: "ghostty", row: 0, column: 0),
         .init(keyCode: 1, legend: "S", name: "T3 Code", bundleID: "com.t3tools.t3code", assetName: "t3-code", row: 1, column: 1),
-        .init(keyCode: 0, legend: "A", name: "Curation Space Admin", bundleID: "com.google.Chrome.app.ibioofnnpndfmiedpmogibjlnljpfebh", assetName: "curation-space-admin", row: 1, column: 0),
+        .init(keyCode: 0, legend: "A", name: "Antinote", bundleID: "com.chabomakers.Antinote", assetName: "antinote", row: 1, column: 0),
         .init(keyCode: 2, legend: "D", name: "Google Chrome", bundleID: "com.google.Chrome", assetName: "chrome", row: 1, column: 2),
         .init(keyCode: 13, legend: "W", name: "Linear", bundleID: "com.linear", assetName: "linear", row: 0, column: 1),
         .init(keyCode: 14, legend: "E", name: "Rex Beta", bundleID: "com.superlogical.rex", assetName: "rex", row: 0, column: 2)

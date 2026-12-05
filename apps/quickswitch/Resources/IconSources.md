@@ -8,9 +8,9 @@ canvases, without a dock tile or rounded-square mask.
   <https://github.com/ghostty-org/website>, rasterized without changing the mark.
 - T3 Code: standalone navigation wordmark from <https://t3.codes>, rendered dark
   charcoal (`#202a27`) for contrast on light wallpapers.
-- Curation Space Admin: transparent violet-and-gold
-  `apps/admin-dashboard/public/icons/admin-512.png` from the owner's Curation
-  Space checkout, retaining the Admin app's original colors.
+- Antinote: the orbit and triangle layers (`orbital 2`, `Asset 3`) from the
+  installed Antinote app's asset catalog, composed as in its app icon without the
+  tile and filled with the app's green (`#00ee9f`).
 - Linear: `icons/linear.svg` from
   <https://github.com/simple-icons/simple-icons>, rendered deep violet (`#5145a6`)
   for contrast on light wallpapers.

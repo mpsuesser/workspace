@@ -10,7 +10,7 @@ Tap **F8** (or remapped Caps Lock), then:
 | --- | -------------------- |
 | Q   | Ghostty              |
 | S   | T3 Code              |
-| A   | Curation Space Admin |
+| A   | Antinote             |
 | D   | Google Chrome        |
 | W   | Linear               |
 | E   | Rex Beta             |
@@ -77,7 +77,7 @@ is used.
 ## Transparent logos
 
 All six apps ship with standalone transparent artwork by default—not dock icons
-or dock-icon cutouts. Ghostty, T3, Linear, Chrome, Curation Space's ensō, and Rex's
+or dock-icon cutouts. Ghostty, T3, Linear, Chrome, Antinote's orbit mark, and Rex's
 mascot are bundled with the app. Sources are recorded in `Resources/IconSources.md`.
 QuickSwitch adds no icon mask, background, or border.
 
@@ -87,7 +87,7 @@ Use **Open Icon Overrides**, then place transparent PNG, PDF, or SVG assets in
 ```text
 ghostty.png
 t3-code.png
-curation-space-admin.png
+antinote.png
 chrome.png
 linear.png
 rex.png

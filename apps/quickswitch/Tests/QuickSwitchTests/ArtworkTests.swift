@@ -20,7 +20,7 @@ import QuickSwitchCore
     }
 }
 
-@Test @MainActor func adminAndChromeRetainTheirAppColors() throws {
+@Test @MainActor func antinoteAndChromeRetainTheirAppColors() throws {
     let model = PaletteModel()
     model.loadIcons()
     func color(_ key: UInt16, x: Int, y: Int) throws -> NSColor {
@@ -31,12 +31,10 @@ import QuickSwitchCore
         return try #require(pixel.usingColorSpace(.sRGB))
     }
 
-    let gold = try color(0, x: 256, y: 100)
-    let violet = try color(0, x: 100, y: 300)
-    #expect(gold.redComponent > gold.blueComponent * 2)
-    #expect(gold.greenComponent > gold.blueComponent * 2)
-    #expect(violet.blueComponent > violet.redComponent)
-    #expect(violet.redComponent > violet.greenComponent)
+    let mint = try color(0, x: 256, y: 300)
+    #expect(mint.alphaComponent == 1)
+    #expect(mint.greenComponent > mint.redComponent * 2)
+    #expect(mint.greenComponent > mint.blueComponent)
 
     let red = try color(2, x: 256, y: 100)
     let blue = try color(2, x: 256, y: 256)
