@@ -1,0 +1,31 @@
+{
+  "lastChangelogVersion": "0.80.3",
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-5.5",
+  "defaultThinkingLevel": "xhigh",
+  "shellCommandPrefix": "shopt -s expand_aliases\neval \"$(grep '^alias ' ~/.zshrc)\"",
+  "theme": "ghostty-sync-770f91a0",
+  "treeFilterMode": "no-tools",
+  "doubleEscapeAction": "none",
+  "editorPaddingX": 2,
+  "showHardwareCursor": true,
+  "autocompleteMaxVisible": 5,
+  "quietStartup": true,
+  "packages": [
+    "npm:glimpseui",
+    "~/repos/pi-effect-harness",
+    "git:github.com/BlockedPath/pi-xai-oauth",
+    "npm:pi-mcp-adapter",
+    "npm:pi-sidequest",
+    "npm:@plannotator/pi-extension"
+  ],
+  "skills": [
+    "-skills/engineering/documentation-driven-development/SKILL.md",
+    "-skills/meta/librarian/SKILL.md",
+    "-skills/tech/mintlify/SKILL.md",
+    "-skills/tech/mintlify-api/SKILL.md"
+  ],
+  "extensions": [
+    "-extensions/voice/index.ts"
+  ]
+}
