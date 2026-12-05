@@ -1,171 +1,249 @@
 ---
 name: blue-ocean-strategy
-description: 'Create uncontested market space using value innovation instead of competing head-to-head. Use when the user mentions "blue ocean", "red ocean", "strategy canvas", "ERRC framework", "value innovation", "non-customers", "buyer utility map", "the market is too crowded", "how do we stand out", or "escape the price war". Also trigger when exploring a new market category, or finding underserved or non-customers. Covers the Four Actions Framework, Six Paths, buyer utility map, and value-cost trade-offs. For real strategy formulation and bad-strategy detection, see good-strategy-bad-strategy. For tech adoption strategy, see crossing-the-chasm. For product positioning, see obviously-awesome.'
-license: MIT
-metadata:
-  author: wondelai
-  version: "1.4.1"
+description: Frameworks from Kim & Mauborgne for creating uncontested market space and making competition irrelevant. Use when reframing competitive strategy, escaping commoditization, designing a new category, or applying Strategy Canvas, ERRC, Six Paths, Three Tiers of Noncustomers, Buyer Utility Map, or Strategic Sequence. Includes selection-bias caveats and inline decline notes for iconic cases that later collapsed.
 ---
 
-# Blue Ocean Strategy Framework
+> **Note:** This skill is independent analysis and commentary, not a reproduction of the original text. It synthesizes the book's core ideas with modern startup practice, surfaces where frameworks are outdated or incomplete, and integrates perspectives from adjacent disciplines. For the full argument and context, read the original book.
 
-Strategic framework for creating uncontested market space that makes the competition irrelevant, based on the simultaneous pursuit of differentiation and low cost.
 
-## Core Principle
+# Blue Ocean Strategy
 
-**Don't compete in bloody red oceans. Create blue oceans of uncontested market space.** Most companies fight for share in existing industries; winners create new market space where competition is irrelevant by delivering a leap in value for both buyers and themselves. Competition-based strategy is zero-sum — value innovation creates new demand and breaks the value-cost trade-off.
+> "How to create uncontested market space and make the competition irrelevant." - W. Chan Kim & Renée Mauborgne (2005, expanded 2015)
 
-## Scoring
+## When to Use
 
-**Goal: 10/10.** Score a strategy by how many of the five Quick Diagnostic rows it satisfies, mapped to the bands below:
+- Stuck in a commoditizing market
+- Designing a new category
+- Reframing competitive strategy
+- Choosing between Porter-style positioning vs category creation
 
-- **9-10** — divergent strategy-canvas curve, eliminates AND creates factors, breaks the value-cost trade-off, converts non-customers, and delivers a 10x utility leap (all 5 rows).
-- **7-8** — value innovation is real but one gate is weak (e.g. strong divergence and cost cuts, but still chasing existing customers rather than non-customers).
-- **5-6** — differentiation without cost cuts, or cost cuts without a value leap: better than rivals on the same factors, not yet value innovation (2-3 rows).
-- **<=3** — competes on the same factors as rivals with a look-alike canvas curve: a red ocean (0-1 rows).
+**Use Porter when:** industry structure is stable, defendable moats matter
+**Use BOS when:** you're trying to escape red-ocean dynamics
+They're complementary, not competing.
 
-Report the current score, which diagnostic rows fail, and the specific ERRC/Six-Paths moves needed to reach 10/10.
+## Honest Scope (Read First)
 
-## Framework
+- Empirical base: ~150 strategic moves, 30+ industries, 100+ years - chosen by the authors. Correlational, post-hoc, sample-selected.
+- The "86% red / 14% blue / 39%/61% profit" headline is **suggestive of a pattern, not a measured fact.** Authors admit no hit-rate data.
+- **Many iconic cases later collapsed.** Treat the framework as a thinking discipline, not a recipe. Inline decline notes appear with each case below.
+- The framework is hard to falsify: when BOS-cited companies fail, the response is "they stopped applying it" or "it wasn't really blue ocean." Use it predictively with care.
+- Bratton/NYPD case is contested (broken-windows critiques, Compstat manipulation). Use as illustrative, not history.
 
-### 1. Red Ocean vs. Blue Ocean
+Full framework details: see [frameworks.md](frameworks.md).
+Case studies with decline caveats: see [cases.md](cases.md).
+Worked examples: see [examples.md](examples.md).
+Integrations and conflicts: see [integration.md](integration.md).
 
-**Core concept:** Red oceans are existing market spaces where rivals fight over shrinking profits; blue oceans are new market spaces where the competition is irrelevant.
+## The Core Insight
 
-| Red Ocean Strategy | Blue Ocean Strategy |
-|-------------------|---------------------|
-| Compete in existing market space | Create uncontested market space |
-| Beat the competition | Make competition irrelevant |
+| Red Ocean | Blue Ocean |
+|-----------|------------|
+| Existing market, defined boundaries | Uncontested space |
+| Beat competition | Make competition irrelevant |
 | Exploit existing demand | Create and capture new demand |
-| Make the value-cost trade-off | Break the value-cost trade-off |
-| Align with differentiation OR low cost | Pursue differentiation AND low cost |
+| Value-cost trade-off | Break value-cost trade-off |
 
-**Examples:** Airlines competing on routes, amenities, and price are red ocean; Cirque du Soleil inventing a new entertainment form, Netflix replacing rental with streaming, and Nintendo Wii trading graphics power for accessible motion gaming are blue.
+**Value Innovation** = pursue differentiation AND low cost simultaneously by eliminating/reducing factors the industry takes for granted while raising/creating factors buyers truly value.
 
-See [references/blue-ocean-examples.md](references/blue-ocean-examples.md) when you want a full worked case to model a move on — Cirque du Soleil, Netflix, Yellow Tail, and Nintendo Wii broken down factor by factor.
+## The Five Frameworks
 
-### 2. Value Innovation
+| Framework | Purpose |
+|-----------|---------|
+| **Strategy Canvas** | Diagnostic - plot competing factors vs offering levels |
+| **ERRC Grid** | Generate value innovation (Eliminate / Reduce / Raise / Create) |
+| **Six Paths** | Find blue ocean opportunities |
+| **Three Tiers of Noncustomers** | Expand demand beyond current customers |
+| **Strategic Sequence** | Test commercial viability before launch |
 
-**Core concept:** The cornerstone of blue ocean strategy — pursue differentiation and low cost simultaneously, creating a leap in value for buyers and the company. Eliminating and reducing over-served factors cuts cost at the same time raising and creating factors lifts buyer value, so value rises faster than cost and the trade-off competitors assume is fixed breaks.
+Three characteristics of a strong strategy curve: **Focus, Divergence, Compelling Tagline**.
 
-| Traditional View | Value Innovation View |
-|-----------------|---------------------|
-| High value = high cost | High value CAN = low cost |
-| Differentiate OR cut costs | Differentiate AND cut costs |
-| Better performance on established factors | New factors; eliminate old factors |
+ERRC mechanics in detail: see [frameworks.md](frameworks.md).
 
-**Example — Cirque du Soleil:** eliminated animal shows, star performers, multiple arenas (cost down); reduced thrill and humor; raised venue quality, artistic music and dance; created theme, refined environment, multiple productions. Outcome: priced above circus, costs below theater, a new market.
+## The Six Paths to Blue Oceans
 
-See [references/value-innovation.md](references/value-innovation.md) when testing whether an idea is genuine value innovation — the Utility x Price x Cost formula with all three terms and the test questions for each.
+| # | Path | Question |
+|---|------|----------|
+| 1 | Alternative industries | What did customers reject when they chose us? |
+| 2 | Strategic groups | What makes customers trade up/down between groups? |
+| 3 | Chain of buyers | Are we targeting purchasers, users, or influencers? Switch focus. |
+| 4 | Complementary products/services | What pain happens before/during/after our product? |
+| 5 | Functional vs emotional appeal | Switch the appeal type |
+| 6 | Trends | What's decisive, irreversible, with clear trajectory? |
 
-### 3. Strategy Canvas
+Cases for each path (with decline notes): see [cases.md](cases.md).
 
-**Core concept:** The diagnostic tool — plot the factors an industry competes on against the offering level for you and competitors. Red oceans show everyone's curve looking the same; a divergent curve signals a blue ocean.
+## Strategic Sequence (Test Before Launch)
 
-**How to use:**
-1. List the industry's competing factors (wine: price, prestige, aging quality, vineyard legacy, complexity, range, marketing)
-2. Plot your curve and competitors' — expect near-identical curves in a red ocean
-3. Ask: which factors do buyers not actually care about? What could be eliminated, reduced, raised, or created? Where does the buyer experience hurt?
+```
+1. UTILITY    → Buyer Utility Map: where are the empty cells?     [No → rethink]
+2. PRICE      → Price Corridor of the Mass: accessible to mass?   [No → rethink]
+3. COST       → Price-minus costing hits target?                  [No → cost-innovate or partner]
+4. ADOPTION   → Employee/partner/public hurdles addressed?        [No → address before launch]
+                ↓
+              Commercially viable
+```
 
-**Example — Yellow Tail wine:**
+Buyer Utility Map = 6 stages × 6 utility levers = 36 cells. Find empty cells where current offerings fail.
 
-| Factor | Industry Average | Yellow Tail |
-|--------|-----------------|-------------|
-| Price, prestige, aging quality | Medium-High | LOW |
-| Vineyard legacy, complexity, range | High | LOW |
-| Easy drinking | Low | HIGH |
-| Fun/adventure, accessibility | Low | HIGH |
+Three stakeholder hurdles: employees (job security), partners (disrupted relationships), public (ethical/safety). Skip any one and execution dies.
 
-**Result:** A different curve = blue ocean.
+Full Buyer Utility Map and Price Corridor: see [frameworks.md](frameworks.md).
 
-See [references/strategy-canvas.md](references/strategy-canvas.md) when plotting your own canvas — a blank template and step-by-step build instructions.
+## Three Tiers of Noncustomers
 
-### 4. Four Actions Framework (ERRC Grid)
+```
+   Existing customers
+     1st tier: soon-to-be (will leave when alternative appears)
+       2nd tier: refusing (considered industry, rejected)
+         3rd tier: unexplored (never considered)
+```
 
-**Core concept:** Four questions that reconstruct buyer value — Eliminate and Reduce cut costs; Raise and Create lift value.
+**The mantras:** Noncustomers before customers. Commonalities before differences. Desegmentation before finer segmentation.
 
-| Action | Question | Examples | Effect |
-|--------|----------|----------|--------|
-| **Eliminate** | Which taken-for-granted factors add no buyer value? | Cirque: animals, stars; Southwest: meals, seat assignments; IKEA: sales staff, assembly | Cost down; friction removed |
-| **Reduce** | What can go well below industry standard? | Yellow Tail: prestige, complexity; Salesforce v1: customization | Cost down; over-serving stops |
-| **Raise** | What should go well above industry standard? | Cirque: artistic value; Dyson: suction, design; Apple: UX | Value up; hard to match |
-| **Create** | What has the industry never offered? | Netflix: unlimited streaming, no late fees; Uber: live tracking, cashless payment | New demand; attracts non-customers |
+**Caveat:** "Three tiers" sounds rigorous but lacks an operational test for whether you have the **competence to seize** a given tier. Don't switch focus to noncustomers if you can't actually serve them.
 
-**Ethical boundary:** Don't eliminate factors buyers truly value (especially safety or accessibility) — test assumptions before cutting.
+## Three Strategic Propositions (All Must Align)
 
-See [references/errc-grid.md](references/errc-grid.md) when running the exercise with a team — a 3.5-hour workshop format, validation checklists, and fresh ERRC matrices for Zoom, IKEA, MinuteClinic, and Khan Academy.
+| Proposition | For Whom | Question |
+|-------------|----------|----------|
+| Value | Buyers | Exceptional buyer value? |
+| Profit | Company | Generates profit? |
+| People | Employees, partners, public | Motivates everyone whose support you need? |
 
-### 5. Six Paths Framework
+Tata Nano had value + profit but **failed the people proposition** (Singur protests + "cheap car" perception). The Singur relocation (2008, plant moved to Sanand) and the post-launch safety/identity perception are separate problems - the framework collapses them, but real-world causation was multi-stranded.
 
-**Core concept:** Six systematic ways to look beyond existing industry boundaries and spot blue ocean opportunities.
+## The Four Execution Hurdles (Tipping Point Leadership)
 
-| Path | Look across | Example | How to apply |
-|------|-------------|---------|--------------|
-| **1. Alternative industries** | Different forms solving the same need | NetJets: alternative to both airlines and jet ownership | Map alternatives → find unmet needs across them |
-| **2. Strategic groups** | Clusters pursuing similar strategies | Lexus: luxury at accessible price | Find over/under-served needs → position between groups |
-| **3. Chain of buyers** | Purchasers vs. users vs. influencers | Novo Nordisk insulin pens: shifted focus from doctors to patients; Bloomberg: traders, not IT purchasers | Identify every buyer in the chain → serve the overlooked one |
-| **4. Complementary offerings** | What happens before, during, after use | Babysitting complements movies → "date night" packages | Map the total experience → bundle away pain points |
-| **5. Functional ↔ emotional appeal** | Flip the industry's basis of appeal | Swatch: watches as fashion; The Body Shop: cosmetics as ethics | Identify current appeal → build the hybrid |
-| **6. Time** | Irreversible trends | iPod/iTunes anticipating digital music; Tesla on EVs | Project the trend's endpoint → build for it today |
+| Hurdle | Tactic |
+|--------|--------|
+| Cognitive ("why change?") | Make people experience reality directly |
+| Resource ("not enough") | Hot Spots / Cold Spots / Horse Trading |
+| Motivational ("don't want to") | Kingpins, Fishbowl Management, Atomization |
+| Political ("they'll block us") | Consigliere, Angels, Silencing Devils |
 
-See [references/six-paths.md](references/six-paths.md) when hunting for opportunities path by path — the prompting questions and a worked example for each of the six.
+## Fair Process (3 E Principles)
 
-### 6. Three Tiers of Non-Customers
+| Principle | Meaning |
+|-----------|---------|
+| **Engagement** | Involve people in decisions |
+| **Explanation** | Why decisions were made |
+| **Expectation Clarity** | What's expected after |
 
-**Core concept:** Blue oceans are created by converting non-customers, not by stealing competitors' customers — non-customers reveal the demand the industry is leaving on the table.
+**Without fair process, even the best strategy fails.** People sabotage execution.
 
-| Tier | Who they are | Opportunity | Example |
-|------|--------------|-------------|---------|
-| **1. Soon-to-be** | Edge of your market, minimally using, ready to jump ship | Small shifts win them over | Pret A Manger: professionals who wanted fast AND healthy |
-| **2. Refusing** | Considered the industry and consciously rejected it | Remove the barrier behind the refusal | JCDecaux: cities refused outdoor ads until bus shelters came free |
-| **3. Unexplored** | Distant markets that never considered you an option | Reframe the offering for their needs | Callaway Big Bertha: beginners and occasional golfers |
+**Elco Plant lesson:** Same company, same strategy, two plants:
+- **Chester** (model non-union workforce): management assumed cooperation, skipped fair process → workers rebelled, strategy failed
+- **High Park** (strong union, expected to resist): management applied fair process → workers cooperated, strategy succeeded
+- The "easy" plant failed; the "hard" plant won. Difference was people management, not strategy.
 
-**Process:** map all three tiers → find commonalities across tiers → identify what would unlock massive demand → build the offering to convert them.
+## Decision Trees
 
-See [references/non-customers.md](references/non-customers.md) when sizing latent demand — how to map each of the three tiers and find the commonalities that unlock them.
+### Are we in a red ocean?
 
-### 7. Strategic Sequence: Utility → Price → Cost → Adoption
+```
+Competitors doing roughly the same thing?
+├─ YES → Red Ocean
+└─ NO → Margins shrinking despite improvement?
+        ├─ YES → Red Ocean trending to commodity
+        └─ NO → Run Strategy Canvas. Curve diverges + has focus + has tagline?
+                ├─ All 3 YES → Blue Ocean
+                └─ Any NO → Red Ocean or weak strategy
+```
 
-**Core concept:** Validate a blue ocean idea in strict order — exceptional buyer utility first, then accessible price, then profitable cost, then adoption hurdles. Failing any gate means rework before proceeding.
+### Will our blue ocean idea work?
 
-| Step | Question | How |
-|------|----------|-----|
-| **1. Buyer utility** | Is there exceptional utility? | Check six levers (productivity, simplicity, convenience, risk reduction, fun/image, environmental friendliness) across the buyer experience cycle (purchase → delivery → use → supplements → maintenance → disposal); solve the biggest blocks |
-| **2. Strategic price** | Is it accessible to the mass of buyers? | Price against alternatives in other forms, not your costs or direct competitors — Cirque priced above circus, below theater |
-| **3. Target cost** | Can we profit at that price? | Strategic price − target margin = target cost; hit it via ERRC and partnering — never by sacrificing utility, never "later" |
-| **4. Adoption** | Who will resist — employees, partners, public, regulators? | Surface hurdles upfront: educate stakeholders, run pilots, engage partners early |
+```
+Step 1: Buyer Utility - find empty cells in 6×6 map
+├─ NO → Stop. Rethink.
+└─ YES → Step 2: Price - accessible to mass?
+         ├─ NO → Re-engineer offer.
+         └─ YES → Step 3: Cost - hit target via cost innovation/partnering?
+                  ├─ NO → Find cost innovations or partner.
+                  └─ YES → Step 4: Adoption hurdles - address all three
+                           → Then launch.
+```
 
-**Ethical boundary:** Win adoption by genuinely addressing stakeholder concerns, not by steamrolling the employees and partners who bear the costs of the shift.
+## The 10 Red Ocean Traps (Critical Practitioner Errors)
 
-See [references/sequence.md](references/sequence.md) when validating an idea gate by gate — the buyer-utility map, strategic-pricing corridor, and target-costing worksheet. See [references/implementation.md](references/implementation.md) when moving from idea to rollout — overcoming the four organizational hurdles and aligning the team behind the shift.
+1. Customer-orientation (focus on noncustomers first)
+2. Going beyond existing industries (most blue oceans are adjacent)
+3. Tech innovation = blue ocean (no - VALUE innovation does)
+4. First-mover advantage (Tellis & Golder: 90% of pioneers fail; first to **get value-cost right** wins)
+5. Differentiation = premium (BOS = both/and)
+6. Low cost = low pricing (strategic pricing vs alternatives)
+7. Innovation broadly (must be specifically value innovation)
+8. Niche thinking (niches are small red oceans)
+9. Win the competition (irrelevance > winning)
+10. Disruption (BOS embraces nondestructive creation)
 
-## Common Mistakes
+## When NOT to Use This Skill
 
-| Mistake | Why It Fails | Fix |
-|---------|-------------|------|
-| **Competing on the same factors** | Stuck in the red ocean | Use ERRC to eliminate and create factors |
-| **Differentiation without cost focus** | Not value innovation | Eliminate/reduce while raising/creating |
-| **Incrementalism** | No leap in value | Aim for 10x improvement on key factors |
-| **Imitating competitors** | Red ocean thinking | Look across the six paths for alternatives |
-| **Ignoring adoption** | Great idea, no execution | Plan for adoption hurdles upfront |
+```
+Operational/execution problem? → BOS is for strategy reframing, skip
+Founding-stage validation? → Use Mom Test first
+Mature stable market with healthy competition? → Probably don't need BOS
+Network-effect / two-sided platform? → BOS handles these poorly
+AI-native fast-cycle category? → Cycle too fast for BOS planning timelines
+```
 
-## Quick Diagnostic
+## Iconic Cases - Decline Notes Inline
 
-| Question | If No | Action |
-|----------|-------|--------|
-| Does the Strategy Canvas show a different curve? | Still in the red ocean | Apply the ERRC framework |
-| Are we eliminating AND creating? | Not value innovation | Use all four actions |
-| Are we breaking the value-cost trade-off? | Traditional competition | Identify over-served factors to cut |
-| Are we converting non-customers? | Fighting for existing share | Map the three tiers of non-customers |
-| Is there a leap in buyer utility? | Incremental improvement | Aim for 10x on key utility levers |
+These cases are taught as canonical wins. Many later collapsed. Cite carefully:
 
-## Further Reading
+- **Cirque du Soleil** - Created circus + theater hybrid. (Note: filed for bankruptcy 2020.)
+- **Curves** - Big Fish/Small Pond gym for women. (Note: filed for bankruptcy 2014.)
+- **The Body Shop** - Functional positioning of cosmetics. (Note: entered administration 2024.)
+- **NABI Buses** - Path 4 complementary services move with fiberglass buses. (Note: distressed sale 2013.)
+- **Yellow Tail wines** - Path 2 across strategic groups. (Note: heavily eroded by imitators.)
+- **NTT DoCoMo i-mode** - Path 1 alternatives. (Note: crushed by iPhone post-2007.)
+- **Southwest Airlines** - Tagline iconic. (Note: ongoing operational/competitive struggles.)
 
-Based on Blue Ocean Strategy by W. Chan Kim and Renée Mauborgne:
+Of ~12 major cases, only ~3 (Novo Nordisk, Bloomberg, Salesforce) remain solidly successful. Detailed cases with full decline analysis: see [cases.md](cases.md).
 
-- [*"Blue Ocean Strategy"*](https://www.amazon.com/Blue-Ocean-Strategy-Expanded-Uncontested/dp/1625274491?tag=wondelai00-20) by W. Chan Kim & Renée Mauborgne (Expanded Edition)
-- [*"Blue Ocean Shift"*](https://www.amazon.com/Blue-Ocean-Shift-Competing-Confidence/dp/0316314048?tag=wondelai00-20) by W. Chan Kim & Renée Mauborgne (practical guide to making the shift)
+## Key Critical Caveats
 
-## About the Authors
+1. **Strategy Canvas X-axis selection is subjective.** The factors you choose to plot determine the analysis. Presented as rigorous; isn't.
+2. **86%/14% headline is post-hoc and sample-selected.** Don't quote as a measured fact.
+3. **First-mover claims need Tellis & Golder's 90% pioneer-fail counterpoint.**
+4. **Three Tiers needs a competence-to-seize test** beyond "can you reach them."
+5. **Bratton/NYPD case** is hagiographic - subsequent research disputes it.
+6. **Tata Nano causal chain** is compressed. Singur ≠ "cheap car" perception ≠ launch failure - they were related but separable.
 
-**W. Chan Kim** and **Renée Mauborgne** are professors of strategy at INSEAD and co-directors of the INSEAD Blue Ocean Strategy Institute. *Blue Ocean Strategy* has sold over 4 million copies in 46 languages, making it one of the best-selling business books of all time.
+## Quick Reference
+
+**Diagnose red ocean:**
+- Competitors converging on offerings
+- Margins shrinking despite operational gains
+- Industry growth flat/negative
+
+**Run Strategy Canvas:**
+- 5-12 competing factors on X-axis
+- Plot self, competitors, industry average
+- Test for focus + divergence + tagline
+
+**Apply ERRC:**
+- ELIMINATE what industry takes for granted
+- REDUCE below industry standard
+- RAISE above industry standard
+- CREATE what's never been offered
+
+**Pre-launch sequence:**
+- Utility passes 6×6 map?
+- Price accessible to mass?
+- Cost achievable at strategic price?
+- Adoption hurdles addressed?
+
+## The Big Idea
+
+> "Don't try to outperform the competition. Make the competition irrelevant by creating new market space."
+
+The framework's lasting contribution isn't the metaphor or the specific tools. It's the question: **What if we stopped trying to win and started designing a different game?**
+
+Worth asking every few years - even when the answer is "no, this game is worth playing."
+
+## Supporting Files
+
+- **[frameworks.md](frameworks.md)** - Strategy Canvas in depth, ERRC mechanics, Buyer Utility Map (6×6), Price Corridor of the Mass, Pioneer-Migrator-Settler map, BOI Index, Imitation barriers, 4-step Visualizing Strategy
+- **[cases.md](cases.md)** - All cases by Path, with inline decline caveats, plus Bratton/NYPD historical contestation, Elco Plant detail
+- **[examples.md](examples.md)** - Worked ERRC tables (Cirque, Yellow Tail), tagline examples, value curve drawings, Strategic Sequence walkthroughs
+- **[integration.md](integration.md)** - Conflicts/integrations with Mom Test, Crossing the Chasm, Monetizing Innovation, $100M Offers, Money Models, $100M Leads, SPIN Selling, Obviously Awesome, Influence

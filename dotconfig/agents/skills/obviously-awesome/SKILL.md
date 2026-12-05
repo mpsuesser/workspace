@@ -1,245 +1,269 @@
 ---
 name: obviously-awesome
-description: 'Define product positioning by mapping competitive alternatives, unique attributes, and best-fit customers to the right market category. Use when the user mentions "positioning", "competitive alternatives", "how to position", "market category", "positioning canvas", "repositioning", "category creation", "what category are we in", or "why prospects dont get what we do". Also trigger when launching a new product, entering a crowded market, or diagnosing why prospects dont grasp the product''s value. Covers the positioning canvas and team workshops. For customer jobs analysis, see jobs-to-be-done. For go-to-market, see crossing-the-chasm.'
-license: MIT
-metadata:
-  author: wondelai
-  version: "1.4.1"
+description: April Dunford's 10-step positioning methodology for B2B tech products. Use when customers don't understand the product, sales cycles are long because reps must "explain it," prospects compare you to wrong competitors, or you face price pressure despite a good product. Covers competitive alternatives, unique attributes, value themes, target market characteristics, market category (Head to Head / Big Fish Small Pond / New Game), and trend layering.
 ---
 
-# Product Positioning Framework
+> **Note:** This skill is independent analysis and commentary, not a reproduction of the original text. It synthesizes the book's core ideas with modern startup practice, surfaces where frameworks are outdated or incomplete, and integrates perspectives from adjacent disciplines. For the full argument and context, read the original book.
 
-April Dunford's "Obviously Awesome" methodology: a structured, repeatable process for defining how your product is the best in the world at delivering something a well-defined set of customers cares a lot about. Positioning determines what customers compare you to, which features they notice, and ultimately whether they buy.
 
-## Core Principle
+# Obviously Awesome
 
-**Positioning is not messaging. Positioning is context.**
+> "Positioning is the act of deliberately defining how you are the best at something that a defined market cares a lot about." - April Dunford (2019)
 
-Positioning defines the context within which customers evaluate your product -- what category they place you in, what alternatives they compare you against, and how they judge your value. Customers always evaluate relative to alternatives; there is no absolute product perception -- a product that seems expensive in one context seems cheap in another. Deliberately choose the context that makes your unique strengths obvious: get it right and messaging, sales, and pricing become dramatically easier; get it wrong and no amount of clever copywriting will save you.
+## When to Use
 
-## Scoring
+Investigate positioning when ANY of these is true:
 
-**Goal: 10/10.** Rate any product's positioning 0-10 using the bands below, and always state the current score with the specific improvements needed to reach 10/10.
+| Sign | What It Looks Like |
+|------|--------------------|
+| **Confused prospects** | Compare you to products you're nothing like |
+| **Long sales cycles** | Reps spend most calls explaining what you are |
+| **High churn** | Customers who buy don't get the expected value |
+| **Price pressure** | Can't command premium despite real differentiation |
 
-| Score | Description |
-|-------|-------------|
-| 0-2 | No clear positioning; customers can't explain what the product is or who it's for |
-| 3-4 | Vague: category unclear, differentiation weak, target customer is "everyone" |
-| 5-6 | Partial: some components clear, others missing; team members describe the product differently |
-| 7-8 | Strong: all five components defined, team aligned, customers generally understand the value |
-| 9-10 | Exceptional: every component reinforces the others; customers immediately get what it is, why it's different, and why they should care |
+Dunford does not give a strict numerical threshold - one strong sign is enough to warrant a positioning audit.
 
-## The Positioning Canvas
+## The Core Insight
 
-The 10 outputs of positioning, captured in one place. Steps 1-5 build the top five; the rest are derived from them. Every team member should fill this out and arrive at the same answers -- divergence signals misalignment.
+**You probably have a positioning problem, not a marketing problem.**
 
-| Component | Fill-in Question | Example Answer |
-|-----------|------------------|----------------|
-| Competitive Alternatives | What would customers use if we didn't exist? | Spreadsheets, consultants, doing nothing |
-| Unique Attributes | What do we have that alternatives don't? | Real-time collaboration on financial models |
-| Value Themes | What value do those attributes enable? | Save 10 hours/week on financial reporting |
-| Best-Fit Customers | Who cares most about that value? | Mid-market CFOs managing 3+ business units |
-| Market Category | What market frame makes our value obvious? | FP&A software |
-| Relevant Trends | What market dynamics create urgency now? | Remote finance teams need real-time collaboration |
-| Positioning Statement | For [target], we are the [category] that [key value] | "For mid-market CFOs, the FP&A platform built for real-time collaboration" |
-| Key Proof Points | What evidence shows our claims are true? | Case studies, usage data, third-party benchmarks |
-| Sales Narrative | How do we tell this story in a sales conversation? | Problem -> old way -> new way -> our solution -> proof |
-| Messaging | What external headline derives from positioning? | "Financial planning that keeps up with your business" |
+When prospects don't understand your product, it's not because you haven't said it loud enough. It's because the **CONTEXT** they're using to evaluate you is wrong.
 
-See [references/positioning-canvas.md](references/positioning-canvas.md) when filling out the canvas for a real product -- it has the blank template plus three fully worked examples (B2B SaaS, consumer app, professional services).
+**Joshua Bell experiment:** World-class violinist played 45 min in a DC subway in 2007. 1,070 people walked past. Earned $32.17. Two days earlier: sold-out Boston Symphony Hall at $100/seat. Same person, same skill. Different context = different perceived value.
 
-## The 5-Step Positioning Process
+**Cake → Muffin:** Sometimes the same product needs a different category. Almost no physical difference between cake and muffin. Big contextual difference.
 
-### Step 1: Identify Your Competitive Alternatives
+## The 5+1 Components
 
-**Core concept:** Understand what your best customers would do if your product vanished tomorrow -- not just direct competitors, but any way they solve the problem today: manual processes, spreadsheets, hiring someone, or doing nothing.
+Positioning is built from 5 components, plus 1 optional layer:
 
-**Why it works:** Customers always evaluate products relative to alternatives, so "differentiated" only has meaning against the real alternatives in your customer's mind.
+| Component | Question | Example |
+|-----------|----------|---------|
+| **1. Competitive Alternatives** | What would they use without you? | Excel, hire intern, do nothing |
+| **2. Unique Attributes** | What do you have that alternatives don't? | Features, capabilities, partnerships |
+| **3. Value** | What can they DO because of those attributes? | Save time, increase revenue (with proof) |
+| **4. Target Market Characteristics** | Who cares MOST? | Best-fit customer profile |
+| **5. Market Category** | What context makes your value obvious? | "CRM for X" |
+| **+1. Relevant Trends** | What in the world makes you matter MORE NOW? | AI, remote work |
 
-**Key insights:**
-- Interview 15-20 existing happy customers, not prospects -- they can tell you what they actually switched from
-- The most common alternative is often not a product -- it's a spreadsheet, a manual process, or the status quo
-- "Do nothing" is your biggest competitor in many markets
-- Group similar alternatives ("general-purpose spreadsheets" rather than Excel, Sheets, Numbers)
-- Different customer segments may have different alternatives
+**Critical:** Dependency chain. Get the order wrong and the whole thing collapses.
 
-**Product applications:**
+```
+Alternatives → Attributes → Value → Target Market → Category → (Trends)
+```
 
-| Context | Application | Example |
-|---------|-------------|---------|
-| New product launch | Interview early adopters on what they used before | "70% used spreadsheets, 20% a generic PM tool, 10% hired contractors" |
-| Repositioning | Survey churned and retained customers | Retained customers compared you to consultants, not software |
-| Competitive analysis | Map alternatives by segment | Enterprise compares to Salesforce; SMBs to spreadsheets |
+Why traditional "For X who Y, our product is a Z that does W unlike V" template fails: assumes you already know category and competitors. For novel products, those are exactly what you're trying to figure out.
 
-**Copy patterns:**
-- "Unlike [competitive alternative], [product] does [unique thing]"
-- "Stop using [painful alternative] for [job]"
-- "You've outgrown [alternative]. Here's what comes next."
+Detailed component definitions: see [frameworks.md](frameworks.md).
 
-**Ethical boundary:** Base alternatives on actual customer research, never assumptions or wishful thinking.
+## The 10-Step Process (High Level)
 
-See [references/competitive-alternatives.md](references/competitive-alternatives.md) when preparing or running the customer interviews -- it has the full question script, the five alternative types, clustering, and "do nothing" analysis.
+| # | Step |
+|---|------|
+| 1 | Understand customers who LOVE the product (best-fit) |
+| 2 | Form cross-functional positioning team (CEO mandatory) |
+| 3 | Align vocabulary, let go of positioning baggage |
+| 4 | List true competitive alternatives (customer view) |
+| 5 | Isolate unique attributes (with proof) |
+| 6 | Map attributes to value themes (1-4 themes) |
+| 7 | Determine who cares a lot (behavioral segmentation) |
+| 8 | Find market frame of reference (the core step) |
+| 9 | Layer on a trend (optional) |
+| 10 | Capture positioning so it can be shared |
 
-### Step 2: Identify Your Unique Attributes
+Step-by-step detail with team formation, baggage handling, value-theme clustering, segmentation: see [frameworks.md](frameworks.md).
 
-**Core concept:** List every attribute -- feature, capability, company characteristic, or approach -- that you have and your competitive alternatives don't. They must be both unique AND true.
+## The Circular Dependency (Why Step 1 Matters)
 
-**Why it works:** Unique attributes are the raw material of differentiation: if it isn't unique it can't differentiate you, and if it isn't true you'll lose trust.
+You can't position for your target market until you know who loves you.
+You can't know who loves you without selling first.
+You can't sell without some positioning.
 
-**Key insights:**
-- Look beyond features: architecture, business model, team expertise, integrations, community
-- "Better" is not unique -- "10% faster" doesn't qualify; "a fundamentally different algorithm enabling real-time processing" might
-- Every attribute must survive the "only we" test: "Only we [attribute]"
-- Attributes are facts about your product; benefits are what customers get from them -- don't confuse the two
-- Cluster related attributes into groups (they become value themes in Step 3)
+**Break the cycle:** Cast wide early ("fishing-net analogy"). Don't position narrowly until you have signal from real users. Then narrow to best-fit.
 
-**Product applications:**
+If you don't have happy customers yet → you don't have positioning yet, you have hypotheses. Use Mom Test for problem validation FIRST. Don't position what you haven't built.
 
-| Context | Application | Example |
-|---------|-------------|---------|
-| Feature launch | Check if it creates a unique attribute | "The only PM tool with built-in time-zone-aware scheduling" |
-| Competitive response | Re-verify uniqueness after competitor updates | Quarterly attribute audit against top 5 alternatives |
-| Acquisition | Identify which acquired attributes are unique | "Their NLP engine processes medical terminology -- no other EMR does" |
+## The Three Positioning Styles (Step 8 - The Core Step)
 
-**Copy patterns:**
-- "The only [category] that [unique attribute]"
-- "Built from the ground up to [unique capability]"
-- "No other [category] can [unique thing] because [reason]"
+Market category is the context customers use to evaluate you. Three styles:
 
-**Ethical boundary:** Never claim attributes that aren't genuinely unique -- if a competitor has it, it's table stakes.
+### Style 1: Head to Head (Existing Category)
 
-See [references/unique-attributes.md](references/unique-attributes.md) when running the attribute-discovery workshop -- it has the elicitation process, the "only we" verification, and clustering into themes.
+Compete in an existing category by being better at one specific dimension.
 
-### Step 3: Map Attributes to Customer Value
+**When to use:** Established category exists, you have a clear advantage on something customers care about, you can be top-3.
+**When NOT:** Category leader is too entrenched, your advantage isn't category-level important.
 
-**Core concept:** For each unique attribute, apply the "So what?" test repeatedly until you reach a value customers actually care about, then group related values into two or three value themes.
+### Style 2: Big Fish, Small Pond (Subsegment)
 
-**Why it works:** Customers buy outcomes, not features -- an attribute is meaningless until you articulate why it matters in the customer's terms. Value themes give your positioning narrative structure and make it memorable.
+Find a subsegment where YOUR strengths are most valuable.
 
-**Key insights:**
-- The "So what?" chain: Feature -> Advantage -> Value ("Real-time collaboration" -> "finance teams work simultaneously" -> "close the books 3 days faster each quarter")
-- Express value in the customer's language, not internal jargon
-- Most products support 2-4 value themes -- more means unfocused positioning
-- Back every theme with proof points: case studies, data, testimonials
-- Themes usually cluster around saving time, saving money, reducing risk, enabling growth, or improving quality
+**When to use:** A subset of customers has needs the leader doesn't address well, your strengths align, the subsegment is big enough.
 
-**Product applications:**
+**This is often the best fit for startups** - you can't out-spend the leader on the broad category, but you can dominate a slice.
 
-| Context | Application | Example |
-|---------|-------------|---------|
-| Messaging development | Build hierarchy from value themes | Primary: "Close books 3x faster." Secondary: "Eliminate version-control errors." |
-| Sales enablement | Talk tracks per theme | Each theme becomes a pitch section with proof points |
-| Content marketing | Content pillars from themes | Blog series, whitepapers, webinars organized by value theme |
+**Example:** Janna Systems failing at "CRM for everyone." Repositioned as "CRM for investment banks": $2M → $70M revenue → $1.7B Siebel acquisition.
 
-**Copy patterns:**
-- "[Value outcome] with [product], powered by [unique attribute]"
-- "Our customers [measurable outcome] because [unique capability]"
-- "[Number]% of customers report [value] within [timeframe]"
+### Style 3: Create a New Game (New Category)
 
-See [references/value-mapping.md](references/value-mapping.md) when running the "So what?" chain on attributes -- it has the full Feature->Advantage->Value walkthrough and proof-point creation.
+Define a new category you can lead.
 
-### Step 4: Define Your Best-Fit Target Customers
+**When to use:** Existing categories don't fit, you can clearly explain the new category in customer terms, you have resources to educate the market (expensive).
+**When NOT (most cases):** You think your product is "unique" (everyone thinks that), no budget to educate, existing categories work "well enough."
 
-**Core concept:** Identify the characteristics that make someone care the most about the value only you deliver -- the tightest possible definition of who your product is perfect for right now, not your total addressable market.
+**Example:** Eloqua coined "marketing automation": $12M → $96M → $870M Oracle acquisition.
 
-**Why it works:** Best-fit customers buy fastest, churn least, refer most, and expand most; nail positioning for them and it expands outward naturally. Their testimonials and case studies are also the most compelling.
+Mark Organ (Eloqua founder) found that successful category creation comes from deeply understanding a narrow set of extreme early customers, not from executives brainstorming acronyms at offsites. The category emerges from observed behavior, not invented positioning.
 
-**Key insights:**
-- Characteristics must be identifiable before you talk to the customer: job title, company size, industry, tech stack -- not psychographics
-- Work backward from your happiest, most successful existing customers
-- "Everyone" is never a valid target -- even horizontal products have best-fit segments
-- Best-fit is not necessarily the biggest market -- it's the most reachable, convincible, and retainable
-- Define negative criteria too: what indicates someone is NOT a fit
+When both a new market boundary AND new evaluation criteria are needed, consider creating a new category. With only one needed, stay within existing category structure. Treat as a heuristic.
 
-**Product applications:**
+### Decision Tree
 
-| Context | Application | Example |
-|---------|-------------|---------|
-| Go-to-market strategy | Launch to the best-fit segment first | "Series B-D SaaS, 50-500 employees, dedicated RevOps person" |
-| Sales qualification | Score leads on best-fit criteria | +20 RevOps title, +15 SaaS industry, +10 for 50-500 employees |
-| Product roadmap | Prioritize best-fit requests | "Best-fit customers all ask for Salesforce integration -- build it next" |
+```
+Does an existing category fit?
+├─ YES → Are you the leader or can become one?
+│        ├─ YES → HEAD TO HEAD
+│        └─ NO → Is there a subsegment where you'd be leader?
+│                ├─ YES → BIG FISH, SMALL POND ← often the answer
+│                └─ NO → Reconsider product, or move to Style 3
+└─ NO → Can you afford to educate the market?
+         ├─ YES → CREATE NEW GAME (rare and risky)
+         └─ NO → Force-fit Style 1 or 2
+```
 
-**Copy patterns:**
-- "Built for [specific customer type] who [specific situation]"
-- "If you're a [role] at a [company type], you know [pain point]"
-- "Purpose-built for [segment], not a generic tool adapted for everyone"
+### Failure Examples
 
-**Ethical boundary:** Best-fit definition is about focus, not exclusion -- never denigrate other segments.
+- **Bic for Her** - Tried to create "pens for women." Pens are pens. Customers ridiculed. Failed.
+- **"Sharing economy for pets" / "Uber for cats"** - Trend layered on product without share-economy mechanics. Disaster.
+- **Long Island Iced Tea → Long Blockchain** - Renamed for crypto trend. Got delisted from Nasdaq.
 
-See [references/target-customers.md](references/target-customers.md) when defining best-fit criteria -- it has the actionable-segmentation tests, negative criteria, personas, and how best-fit differs from TAM.
+### Big Fish / Small Pond Illustrative Example: "Coke for Dogs"
 
-### Step 5: Choose Your Market Category
+Dunford's hypothetical: take Coke and reposition for the pet-treat subsegment ("tastes like bones"). Different competitors, different value, different category - same product. Sometimes a subsegment IS available; you just have to look creatively.
 
-**Core concept:** Select the market frame of reference that makes your unique value most obvious. Three strategic options: compete head-to-head in an existing category, create a subcategory, or create a new category.
+Wattpad case (often omitted): repositioned a writing-platform product after finding a subset of users using it differently. See [cases.md](cases.md).
 
-**Why it works:** The category triggers assumptions in the customer's mind about what your product does, who it competes with, and how it should be priced -- the right category leverages those assumptions in your favor; the wrong one fights them.
+## Decision Trees
 
-**Key insights:**
-- **Head-to-head:** claim "best" in an established category customers already understand; you inherit all its assumptions and competitors
-- **Subcategory:** redefine how a slice of an existing category is evaluated ("CRM for real estate") -- built-in awareness with shifted criteria
-- **New category:** only when genuinely unlike anything existing; you pay an "education tax" teaching customers the category before they can evaluate you
-- Changing category changes everything: competitors, evaluation criteria, pricing and buyer expectations
-- Test the choice: do prospects "get it" in the first 30 seconds of a conversation?
+### Do I have a positioning problem?
 
-**Product applications:**
+```
+Are any of these true?
+├─ Confused prospects (compare you to wrong things)
+├─ Long sales cycles (always explaining)
+├─ High churn (buyers don't get expected value)
+├─ Price pressure (can't command premium)
+└─ If multiple signs apply → likely positioning problem
+```
 
-| Context | Application | Example |
-|---------|-------------|---------|
-| Startup positioning | Choose initial category | "AI writing assistant" (existing) over "content intelligence platform" (new) |
-| Market expansion | Shift category as product matures | "Email marketing tool" -> "customer engagement platform" |
-| Competitive response | Reframe when competitors flood your category | "Project management" -> "product development workflow" |
+### Should I reposition?
 
-**Copy patterns:**
-- Existing: "The best [category] for [best-fit customers]"
-- Subcategory: "[Modifier] [category] -- [category] reimagined for [specific need]"
-- New category: "Introducing [new category]: [one-sentence definition]"
+```
+Major trigger occurred?
+├─ New competitor changes landscape
+├─ Regulations change
+├─ Economic climate shift
+├─ New technology disrupts category
+├─ Customer attitude shifts
+└─ YES to any → Run the 4 weak-positioning signs check
+                ├─ Multiple failing → Start at Step 4 (re-check alternatives)
+                └─ All clear → Stay course
+```
 
-**Ethical boundary:** Don't create a new category purely to avoid competition -- only when your product genuinely can't be understood within existing frameworks.
+Dunford recommends "checking in" on positioning every six months OR when there's a major event - not mandatory periodic repositioning. **Reposition when triggers occur, not on schedule.** Adding a large competitor doesn't necessarily mean positioning should change.
 
-See [references/market-category.md](references/market-category.md) when choosing between head-to-head, subcategory, and new category -- it has the decision framework and the education-tax analysis.
+## Critical Caveats and Soft Heuristics
 
-## Market Reference Points
+- **"Big Fish / Small Pond is often the best fit for startups"** - heuristic. Selection bias is severe in any consultant's dataset (clients tend to be companies that already need help, often because they're not category leaders). Don't read as a measured rule.
+- **Two-dimensional stretch (new boundary + new criteria → new category)** - heuristic, not law. Use as guidance.
+- **"Check in every six months"** - Dunford's actual phrasing is "checking in on your positioning every six months OR when there has been a major event." It's a check, not a mandatory reposition.
+- **No "2+/4 weak signs" threshold** - the source doesn't quantify how many signs trigger a positioning problem. Use judgment.
 
-Trends act as tailwinds: a real, widely acknowledged trend that connects directly to your unique value makes positioning feel timely and inevitable rather than arbitrary. Use trends as supporting evidence, never the core of your positioning. Example: "As finance teams go remote, real-time collaboration isn't a nice-to-have -- it's essential."
+## Customer Sales Story (After Positioning Locked)
 
-**Warning signs of trend abuse:** your positioning only makes sense in light of the trend; the trend connects to no unique attribute; the trend is aspirational rather than actually happening.
+Once positioning is locked, build a sales story in 6 stages:
 
-## Team Positioning Exercise
+| # | Stage | Content |
+|---|-------|---------|
+| 1 | The Problem | Pain customers feel |
+| 2 | Current Solutions / Gap | Why alternatives fail |
+| 3 | Perfect World | What it would look like solved |
+| 4 | Product Introduction | Here's how we solve it |
+| 5 | Value Themes | The 1-4 ways we deliver value |
+| 6 | Next Steps | What to do now |
 
-Positioning requires cross-functional alignment: include founders (vision), product (unique attributes), sales (objections and alternatives), marketing (category and messaging), and customer success (best-fit evidence). Run it in three parts: pre-work gathering customer research and win/loss data (1-2 weeks before), a 2-3 hour workshop walking all five steps to consensus, and post-work documenting the canvas and aligning customer-facing materials. The most important output is alignment -- everyone describing the product the same way.
+Sales story comes BEFORE messaging. Story drives messaging, not vice versa. Then write a master messaging document to prevent message creep.
 
-See [references/team-exercise.md](references/team-exercise.md) when facilitating the workshop -- it has the minute-by-minute agenda, pre-work checklist, and remote adaptations.
+**Customers vs investors warning:** Don't say "disruption" to customers. Investor language alienates buyers. Save category-creation language for fundraising.
 
-## Common Mistakes
+## Positioning ≠ Messaging ≠ Branding
 
-| Mistake | Why It Fails | Fix |
-|---------|-------------|-----|
-| Positioning for everyone | Dilutes differentiation; no one feels it was built for them | Tighten best-fit definition to the segment that cares most |
-| Confusing positioning with messaging | Words without strategy sound good but don't resonate | Do the positioning work first; derive messaging from it |
-| Listing features instead of value | Customers buy outcomes; feature lists overwhelm | Apply the "So what?" test until you reach customer value |
-| Copying competitor positioning | Invites direct comparison on their terms | Build positioning from attributes only you can own |
-| Changing positioning too frequently | Confuses customers, sales, and market | Commit for 6-12 months; adjust messaging more often |
-| Creating a new category prematurely | Pays the "education tax" without resources to educate | Start in an existing category or subcategory; create new only with traction and resources |
-| Ignoring competitive alternatives | Differentiation exists in a vacuum | Run the Step 1 happy-customer interviews about what they used before |
+These three terms are used interchangeably and shouldn't be.
 
-## Quick Diagnostic
+- **Positioning** = internal strategic document. Defines your competitive context, unique attributes, and target market. Not customer-facing. This is what this skill covers.
+- **Messaging** = customer-facing translation of positioning. The words on your website, in your pitch deck, in your ads. Positioning makes messaging obvious; without positioning, messaging is guesswork.
+- **Branding** = the emotional associations customers have with your company over time. Builds slowly through repeated, consistent exposure. Can't be written in a workshop.
 
-| Question | If No | Action |
-|----------|-------|--------|
-| Can every team member describe the product the same way? | Positioning isn't aligned | Run a team positioning exercise |
-| Do prospects understand what you do in under 30 seconds? | Category is wrong or unclear | Re-evaluate your market category choice |
-| Can you name 3 things you do that no competitor does? | Weak unique attributes | Deep-dive attribute discovery with customer input |
-| Do you know what customers would use if you didn't exist? | Unknown competitive alternatives | Run the Step 1 happy-customer interviews on alternatives |
-| Can you articulate why best-fit customers choose you? | Value themes are unclear | Run the "So what?" mapping exercise |
-| Is your best-fit definition specific enough to target proactively? | Target is too broad | Analyze best customers for common actionable characteristics |
+**Key Dunford point:** Most teams skip positioning and jump straight to messaging. The messaging then changes weekly because there's no foundation underneath it - every new opinion reshapes the copy. Fix the positioning first; the messaging becomes obvious.
 
-See [references/case-studies.md](references/case-studies.md) when you want a worked precedent to model a real engagement on -- it walks through repositioning wins, niche discovery, and category creation end to end.
+| Layer | What It Is | Who Owns It | How Often It Changes |
+|-------|------------|-------------|----------------------|
+| Positioning | Internal strategic foundation | CEO + cross-functional team | Rarely (major triggers only) |
+| Messaging | Customer-facing language | Marketing | Quarterly or as tests demand |
+| Branding | Emotional associations | Marketing + Design (long game) | Slowly, over years |
 
-## Further Reading
+## Critical Numbers
 
-- [Obviously Awesome by April Dunford](https://www.amazon.com/Obviously-Awesome-Product-Positioning-Customers/dp/1999023005?tag=wondelai00-20) — The definitive guide to product positioning
-- [Sales Pitch by April Dunford](https://www.amazon.com/Sales-Pitch-Compelling-Positioning-Positioning/dp/1999023021?tag=wondelai00-20) — How to translate positioning into a winning sales narrative
+| Number | Rule |
+|--------|------|
+| **5+1** | Components of positioning |
+| **10** | Steps in the process |
+| **3** | Positioning styles |
+| **3-12** | Team size for workshop |
+| **1-2** | Members per function on positioning team |
+| **1-4** | Value themes |
+| **2-5** | Clusters of competitive alternatives |
+| **6 months** | Frequency to check in (not mandatory reposition) |
+| **30 sec** | Time customer should need to "get it" |
 
-## About the Author
+## When NOT to Use This Skill
 
-April Dunford is a positioning consultant who has worked with over 200 companies, including Google, IBM, Postman, and Epic Games, after 25 years as a startup VP of Marketing. Her book "Obviously Awesome" (2019) codified the repeatable positioning methodology that became the industry standard; the follow-up "Sales Pitch" (2023) extends it into sales conversations.
+```
+Pre-product, validating problem? → Mom Test instead. Don't position what you haven't built.
+Pure consumer (TikTok-style)? → Brand and content matter more than positioning
+Commodity goods? → Price is the only differentiator
+Internal tools? → No customer-facing positioning needed
+Genuine 10x product / strong network effects / PLG with self-explaining UX? → Positioning matters but doesn't WIN the game
+```
+
+## Where Positioning Is Less Critical
+
+Modern counter-examples to "positioning is foundational":
+
+| Company | What Won (Positioning Was Secondary) |
+|---------|--------------------------------------|
+| TikTok | Algorithm + content distribution |
+| Stripe | Developer experience + API quality |
+| OpenAI / ChatGPT | Product capability shock |
+| Linear | Product craft + design |
+| Cursor | Better-than-Copilot AI; word-of-mouth |
+| Figma | Browser-based collab + free tier; network effects |
+
+**Pattern:** When product is genuinely 10x better, OR strong network effects, OR product-led, positioning matters but doesn't win.
+
+## The Big Idea
+
+> "Context is everything. Without context, no one can know if your product is good, bad, or even relevant to them."
+
+Positioning isn't marketing, branding, or messaging. It's choosing the context customers use to evaluate you.
+
+The frame determines: who shows up as a customer, who shows up as a competitor, what "value" means, what "expensive" means, what "good" means.
+
+Most companies let positioning happen accidentally. Dunford's contribution: **positioning is a deliberate choice, not a default.**
+
+## Supporting Files
+
+- **[frameworks.md](frameworks.md)** - 10-step process detail (team formation, baggage, attributes/value mapping, segmentation), positioning canvas, traditional template critique
+- **[cases.md](cases.md)** - Janna Systems, Eloqua, Wave, Arm & Hammer, Wattpad, Redgate, Bic for Her, Long Blockchain
+- **[examples.md](examples.md)** - Worked positioning canvases, sales-story templates, value-theme clustering examples, "so what?" tests
+- **[integration.md](integration.md)** - Integration and conflicts with Mom Test, Crossing the Chasm, Blue Ocean Strategy, Monetizing Innovation, $100M Offers, $100M Money Models, $100M Leads, SPIN Selling, Influence

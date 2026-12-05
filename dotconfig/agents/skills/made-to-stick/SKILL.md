@@ -1,248 +1,248 @@
 ---
 name: made-to-stick
-description: 'Craft messages that are understood, remembered, and drive action using the SUCCESs checklist (Simple, Unexpected, Concrete, Credible, Emotional, Stories). Use when the user mentions "make it memorable", "no one remembers our pitch", "tagline", "value proposition", "why the message isnt landing", "curse of knowledge", or "concrete language". Also trigger when writing a pitch deck, simplifying a complex product explanation, or making a presentation more compelling. Covers the six SUCCESs traits and the curse of knowledge. For narrative brand frameworks, see storybrand-messaging. For viral sharing, see contagious.'
-license: MIT
-metadata:
-  author: wondelai
-  version: "1.4.0"
+description: "Applies the SUCCESs Framework from Made to Stick by Chip Heath and Dan Heath. Use when crafting messages that need to be remembered, writing pitches, creating presentations, designing training materials, telling stories that drive action, or diagnosing why a message isn't landing. The six principles (Simple, Unexpected, Concrete, Credible, Emotional, Stories) diagnose and fix communication failures. Triggers include 'how do I make this memorable', 'my pitch isn't landing', 'people forget what we told them', 'how do I tell a better story', 'our training materials are boring', 'how do I present data compellingly', 'nobody remembers our message', 'how do I get people to care about this', 'my writing is too abstract'. NOT for channel selection (use Traction), not for brand messaging structure (use StoryBrand), not for positioning (use Obviously Awesome)."
 ---
 
-# Made to Stick Framework
+> **Note:** This skill is independent analysis and commentary, not a reproduction of the original text. It synthesizes the book's core ideas with modern startup practice, surfaces where frameworks are outdated or incomplete, and integrates perspectives from adjacent disciplines. For the full argument and context, read the original book.
 
-A framework for crafting ideas and messages that are understood, remembered, and drive lasting action. Based on decades of research into why some ideas survive and others die.
 
-## Core Principle
+# Made to Stick
 
-**The Curse of Knowledge is the single greatest barrier to effective communication.** Once we know something, we can't imagine not knowing it—which makes us bad at explaining our ideas to others. Sticky ideas aren't born, they're made: the SUCCESs framework provides six principles that make any idea more memorable and impactful.
+> "There is no such thing as an inherently uninteresting subject. There are only uninterested communicators." - Chip Heath & Dan Heath
 
-## Scoring
+## Should You Use This Skill?
 
-**Goal: 10/10.** Score any messaging (copy, presentations, campaigns, onboarding) by running the [Quick Diagnostic](#quick-diagnostic): rate each of the six traits 1-10, then map the 6-60 total to a band (50-60 = 9-10, extremely sticky; 35-49 = 7-8, strong; 20-34 = 4-6, forgettable; below 20 = ≤3, won't stick). Always state the current score, which traits scored lowest, and the specific fix from the diagnostic's Fix column.
+```
+Is your message failing to land?
+|-- YES --> Do people understand it but forget it?
+|   |-- YES --> Probably missing CONCRETE or STORIES. Check those principles.
+|   +-- NO  --> Do people tune out before hearing it?
+|               |-- YES --> Missing UNEXPECTED (no hook) or SIMPLE (too complex).
+|               +-- NO  --> Do they hear it but not care?
+|                           |-- YES --> Missing EMOTIONAL. They believe but don't act.
+|                           +-- NO  --> Do they care but not believe it?
+|                                       |-- YES --> Missing CREDIBLE.
+|                                       +-- NO  --> THIS SKILL. Run the full diagnostic.
++-- NO  --> Is the message landing but people aren't acting?
+            |-- YES --> Missing STORIES (no mental simulation of action) or
+            |           EMOTIONAL (they believe but don't feel).
+            +-- NO  --> The message is working. Don't fix what isn't broken.
+```
+
+---
+
+## The Core Insight
+
+**The enemy of sticky messages is the Curse of Knowledge.**
+
+Once you know something, you can't imagine not knowing it. You tap a song on a table and think it's obvious - but listeners guess correctly only 2.5% of the time (you predicted 50%). This is the tappers-and-listeners experiment, and it's the central metaphor of the entire book.
+
+Every expert, every founder, every leader suffers from this curse. It makes you talk in abstractions when your audience needs concrete details. It makes you assume shared context that doesn't exist. It makes your messages forgettable.
+
+The SUCCESs framework is the systematic antidote.
+
+### Why Most Messages Die
+
+```
+WHAT COMMUNICATORS DO:                 WHAT STICKY MESSAGES DO:
+Bury the lead in context               Lead with the core (SIMPLE)
+Start with what's expected              Start with what's surprising (UNEXPECTED)
+Speak in abstractions                   Speak in sensory, tangible terms (CONCRETE)
+Rely on their own authority             Let the message prove itself (CREDIBLE)
+Appeal to reason and logic              Appeal to identity and feeling (EMOTIONAL)
+Present conclusions                     Tell stories that simulate action (STORIES)
+```
+
+---
 
 ## The SUCCESs Framework
 
-**S**imple · **U**nexpected · **C**oncrete · **C**redible · **E**motional · **S**tories
-
-**Not a checklist—a toolkit.** Not every sticky idea uses all six, but the stickiest ideas tend to use most of them—don't force all six onto a message that only needs two.
+Six principles. Not a checklist where you need all six, but a diagnostic toolkit. Most messages fail on 1-2 specific principles. Identify which ones and fix those.
 
 ### 1. Simple
 
-**Core concept:** Find the core of the idea and share it compactly. Simple ≠ dumbed down—it means ruthless prioritization: "if you say three things, you say nothing."
+**Find the core. Share the core. Nothing else.**
 
-**The Commander's Intent:** if everything else goes wrong, what ONE thing must we accomplish? For messaging: if people remember ONE thing about your product, what should it be? **The inverted pyramid:** lead with the most important thing; readers who stop anywhere still got the core.
+This is not about dumbing down. It's about forced prioritization - finding the single most important thing and saying it in a way that's both compact and profound.
 
-**Techniques for simplicity:**
+**Commander's Intent (CI):** The military's solution to the Curse of Knowledge. Instead of detailed battle plans that fall apart on contact with the enemy, officers communicate the ONE thing that matters: "Break the will of the enemy in this region." Soldiers can improvise around that intent when plans fail.
 
-| Technique | How It Works | Example |
-|-----------|-------------|---------|
-| **Core message** | Strip to the essential | Southwest: "THE low-fare airline" |
-| **Analogy** | Explain new via known | "It's like Uber for dog walking" |
-| **Generative** | Core idea that generates behavior | "Names, names, names" (local newspaper motto) |
+**Your Commander's Intent:** If your audience remembers only ONE thing, what must it be?
 
-**Application to product messaging:**
+**Tools for simplicity:**
 
-| Before (Complex) | After (Simple) |
-|-------------------|----------------|
-| "AI-powered, cloud-native customer engagement platform with omnichannel capabilities" | "Talk to all your customers in one place" |
-| "We leverage machine learning algorithms to optimize conversion funnels" | "We find why visitors don't buy and fix it" |
-| "Enterprise-grade project management with Gantt charts, resource allocation..." | "The simplest way to manage projects" |
+| Tool | How It Works | Example |
+|------|-------------|---------|
+| **Inverted Pyramid** | Lead with the most important info first | Journalism standard: headline, lead, details |
+| **Generative Analogy** | Compress an idea into a schema people already have | Disney calls employees "cast members" - this single metaphor generates correct behavior across thousands of situations |
+| **High-Concept Pitch** | Describe via known reference points | "Jaws on a spaceship" (Alien), "Die Hard on a bus" (Speed) |
+| **Proverbs** | Compact + profound | "A bird in the hand is worth two in the bush" - simple AND deep |
 
-**The test:** Can you explain it to a smart 12-year-old? **Warning:** don't simplify into emptiness—"we make the world better" is simple but meaningless.
+**The accuracy trap:** Don't sacrifice memorability for completeness. "Maximize shareholder value" is accurate but generates no useful behavior. Southwest's "THE low-fare airline" is less precise but drives every decision in the company.
 
-See [references/simple.md](references/simple.md) when you can't reduce a message to one core idea—it has the Commander's Intent exercise, the inverted-pyramid pattern, and five "find the core" drills.
+**Test:** Can a front-line employee use your message to make a decision you'd agree with, without asking you?
 
 ### 2. Unexpected
 
-**Core concept:** Get attention by breaking patterns (surprise); hold attention by creating curiosity gaps (interest). The surprise must connect to the core message—identify the counterintuitive implication and communicate that.
+**Get attention with surprise. Keep attention with curiosity.**
 
-**Example surprises:**
+Two problems, two solutions:
 
-| Category | Expected | Unexpected (Sticky) |
-|----------|----------|---------------------|
-| **Product launch** | "Introducing our new feature" | "We removed your favorite feature. Here's why." |
-| **Statistics** | "Obesity is growing" | "A bag of movie popcorn has more fat than a bacon-and-eggs breakfast, Big Mac and fries, and steak dinner — combined" |
-| **Value prop** | "Save money on insurance" | "15 minutes could save you 15%" (specific, unexpected) |
+| Problem | Solution | Mechanism |
+|---------|----------|-----------|
+| Getting attention | **Surprise** | Break a schema (violate expectations) |
+| Keeping attention | **Curiosity** | Open a knowledge gap, then fill it |
 
-**Creating curiosity gaps** — open a gap in knowledge, create the desire to fill it:
+**The surprise sequence:**
+1. Identify the central message
+2. Figure out what is counterintuitive about it
+3. Communicate it in a way that breaks the audience's guessing machine
 
-| Technique | How It Works | Example |
-|-----------|-------------|---------|
-| **Question** | Ask what they don't know | "What's the #1 reason startups fail?" |
-| **Prediction** | Ask them to predict | "How many X do you think...?" |
-| **Mystery** | Present a puzzle, delay the resolution | "Nordstrom once refunded a set of tires. They don't sell tires." |
-| **Challenge** | Violate assumptions | "Everything you know about X is wrong" |
+**Gap Theory of Curiosity (Loewenstein, 1994):** Curiosity happens when there's a gap between what we know and what we want to know. To make people curious: (1) point out what they DON'T know, (2) highlight that they should care, (3) fill the gap.
 
-**Anti-pattern:** Gimmicky surprise without substance.
+**Mysteries vs. surprise:** Surprise gets attention in a moment. Mysteries keep attention across time. Structure complex messages as mysteries when possible.
 
-See [references/unexpected.md](references/unexpected.md) when a message reads as predictable—it has techniques for finding the counterintuitive angle and engineering curiosity gaps.
+**Warning:** Surprise for its own sake (gimmicks) is counterproductive. The surprise must serve the core message.
 
 ### 3. Concrete
 
-**Core concept:** Use sensory language and specific details instead of abstract concepts. Abstraction kills memorability; the more concrete and specific the idea, the stickier it becomes.
+**Speak in sensory language. Actions, things, images - not abstractions.**
 
-**Abstract vs. Concrete:**
+"Of the six traits, concreteness is perhaps the easiest to embrace. It may also be the most effective."
+
+**Why we slip into abstraction:** Expertise makes you think in patterns and principles. You forget your audience thinks in concrete examples. Engineers make drawings more elaborate when they should walk to the factory floor.
+
+**Velcro Theory of Memory:** The more sensory hooks an idea has, the more it sticks. Abstract ideas have few hooks. Concrete ideas (sights, sounds, smells, touch, taste) have many.
 
 | Abstract | Concrete |
 |----------|----------|
-| "Improve customer experience" | "Customers get their order in 30 minutes, still hot" |
-| "Increase engagement" | "Users open the app 8 times a day" |
-| "Optimize efficiency" | "Reduce report generation from 4 hours to 10 minutes" |
-| "World-class support" | "Call us and a human answers in under 60 seconds" |
-| "Scalable solution" | "Handle 10,000 users on day one without code changes" |
+| "Increase customer satisfaction" | "When a guest's towel falls in the pool, replace it before they ask" |
+| "The next great search engine" | "Seat 131 passengers, fly nonstop Miami to NYC, land on Runway 4-22 at La Guardia" |
+| "We value diversity" | "Our longest-tenured member is a 73-year-old retired government worker with no prior dance experience" |
+| "Improve employee productivity" | "If wireless saves an employee 1-2 minutes per day, it's paid for itself" |
 
-**The Velcro theory of memory:** concrete ideas have more "hooks"—"bicycle" is easier to remember than "vehicle" because you can picture it.
+**The "White Things" test:** Name white things in the world (hard). Name white things in your refrigerator (easy). Concreteness focuses and mobilizes thinking.
 
-**Techniques for concreteness:**
-
-| Technique | How It Works | Example |
-|-----------|-------------|---------|
-| **Specific numbers** | Replace "a lot" with exact figures | "2,347 customers" not "thousands" |
-| **Sensory language** | Engage senses | "Crispy, not crunchy" |
-| **Concrete example** | Replace category with instance | "Like John, a 35-year-old teacher in Denver" |
-| **Before/after** | Tangible transformation | "Before: 4 hours. After: 10 minutes." |
-
-**Application:** features → outcomes; percentages → real numbers ("saves 40%" → "saves 16 hours/month"); categories → specific examples ("restaurants" → "pizza shops in Brooklyn"); demos > feature lists.
-
-See [references/concrete.md](references/concrete.md) when a message stays abstract—it has sensory-language drills and the abstract-to-concrete conversion process.
+**For founders:** Visit actual customers. General Mills sent the Hamburger Helper team into customers' homes ("Fingertips" program). Abstract data produced abstract strategy. Concrete observation produced an 11% sales increase.
 
 ### 4. Credible
 
-**Core concept:** Help people believe your idea using external credibility (authorities, credentials) and internal credibility (vivid details, human-scale statistics, testable claims)—internal is more powerful.
+**Make the audience believe you - or better, let them believe themselves.**
 
-**External credibility:**
+Three sources of credibility, from external to internal:
 
-| Source | How It Works | Example |
-|--------|-------------|---------|
-| **Authorities** | Expert endorsement | "Recommended by Harvard Business Review" |
-| **Anti-authorities** | Real people with experience | "Here's what a customer with the same problem found" |
-| **Credentials** | Verifiable achievements | "10 years experience, SOC 2 certified" |
+| Source | Type | Examples |
+|--------|------|----------|
+| **Authorities** | External | Experts with credentials, celebrities, anti-authorities (real people with lived experience) |
+| **The Message Itself** | Internal | Vivid details, human-scale statistics, the Sinatra Test |
+| **The Audience** | Self-verify | Testable credentials ("See for yourself") |
 
-**Internal credibility:**
+**Anti-authorities are often stronger than authorities.** Pam Laffin (29-year-old smoker dying of emphysema) was more persuasive for anti-smoking than any surgeon general could be. Honesty and lived experience > status.
 
-| Technique | How It Works | Example |
-|-----------|-------------|---------|
-| **Vivid details** | Specificity implies truth | "On Tuesday at 3pm, in the conference room on the 4th floor..." |
-| **Human-scale statistics** | Relate numbers to experience | Not "10TB of data" but "every book ever written, 100 times" |
-| **The Sinatra Test** | One example so good it proves everything | "If I can make it there, I can make it anywhere" |
-| **Testable credential** | Let them verify | "Try it free for 14 days" |
+**Statistics rule:** Never use a number in isolation. Always use statistics to illustrate a RELATIONSHIP. "5,000 nuclear warheads" means nothing. One BB in a bucket (Hiroshima), then 5,000 BBs poured in (current arsenal) - the roar that went on and on, followed by dead silence. That's a statistic that changes minds.
 
-**The Sinatra Test:** one reference so impressive it handles all objections—"We secured the White House" (security), "We handle Super Bowl traffic" (scalability), "Used by Apple, Google, and Microsoft" (quality).
+**The Human-Scale Principle:** Reframe statistics in terms people can intuit. Not "sun to earth accuracy" but "New York to LA, within two thirds of an inch."
 
-**Making statistics stick:** put them in a context people understand—not "37 grams of saturated fat" but "more saturated fat than a Big Mac, fries, and milkshake combined."
+**The Sinatra Test:** "If I can make it there, I'll make it anywhere." One example that alone establishes credibility for an entire domain. Safexpress delivered Harry Potter books on release day (every book, every bookstore, 8 AM, no leaks) - that single credential won a Bollywood distribution deal.
 
-See [references/credible.md](references/credible.md) when a claim sounds unbelievable—it has authority types, the Sinatra Test, and methods for making statistics human-scale.
+**Testable Credentials:** The most powerful form. Outsource credibility to the audience. "Are you better off than you were four years ago?" (Reagan). "Where's the beef?" (Wendy's). Let people discover the truth themselves.
 
 ### 5. Emotional
 
-**Core concept:** Make people feel something—people act on emotion, not analysis. Statistics numb; stories about individuals inspire action. Mother Teresa principle: "If I look at the mass, I will never act. If I look at the one, I will."
+**Make people care. Belief without feeling doesn't produce action.**
 
-**Emotional appeals:**
+"If I look at the mass, I will never act. If I look at the one, I will." - Mother Teresa
 
-| Approach | How It Works | Example |
-|----------|-------------|---------|
-| **Individual focus** | One person's story > statistics | "Meet Sarah, who..." > "10,000 people affected" |
-| **Self-interest** | "What's in it for me?" | WIIFM: features → personal benefits |
-| **Identity** | "What would someone like me do?" | "Texans don't litter" (Don't Mess with Texas) |
-| **Maslow's hierarchy** | Appeal to the right level | Security, belonging, esteem, self-actualization |
+**The Rokia Study:** People donated $2.38 to save one named girl (Rokia, 7, from Mali). People donated $1.14 when given statistics about millions suffering. People given BOTH Rokia + statistics donated $1.43. **Statistics actively suppressed emotional giving.** The analytical frame of mind is the enemy of empathy.
 
-**The identity approach:** people decide based on identity, not calculation—frame your product as consistent with who they want to be:
+**Three strategies for making people care:**
 
-| Identity Frame | Product | Message |
-|---------------|---------|---------|
-| "I'm an innovative leader" | SaaS tool | "For teams that move fast" |
-| "I care about my health" | Food product | "Made with ingredients you can pronounce" |
-| "I'm a serious professional" | B2B service | "The tool Fortune 500 CTOs rely on" |
+| Strategy | Mechanism | Example |
+|----------|-----------|---------|
+| **Association** | Link idea to something people already care about | "Don't Mess with Texas" - link littering to state pride, not environment |
+| **Self-Interest (WIIFY)** | Answer "What's In It For You?" | But go beyond features to identity - Maslow's peak, not basement |
+| **Identity** | Appeal to who people ARE or want to be | "What would someone like me do?" (James March's identity model) |
 
-**Avoid the "semantic stretch":** don't over-abstract the emotion—"Support the troops" beats "Support our national defense infrastructure."
+**Maslow's Basement problem:** Marketers default to base-level appeals (save money, save time). Often the audience cares more about self-actualization, belonging, or esteem. "Don't Mess with Texas" worked because it appealed to Texan identity (esteem/belonging), not to environmental duty (abstract).
 
-See [references/emotional.md](references/emotional.md) when a message is all logic and no feeling—it has the individual-focus, identity, and self-interest appeal frameworks.
+**Semantic Stretch warning:** Some words get used so often they lose emotional power ("unique," "quality," "innovative," "cutting-edge"). If a word could apply to any company in your industry, it's emotionally dead.
 
 ### 6. Stories
 
-**Core concept:** Stories are flight simulators for the brain: they simulate experience, inspire action, stay memorable through narrative structure, and bypass resistance (people don't argue with stories).
+**Stories are flight simulators for the brain.**
 
-**Three story plots that work:**
+Mental simulation research shows that imagining an event activates the same brain regions as experiencing it. Stories don't just inform - they prepare people to act.
 
-| Plot | Structure | When to Use | Example |
-|------|-----------|-------------|---------|
-| **Challenge** | Protagonist overcomes obstacle | Inspire courage, perseverance | "We started in a garage..." |
-| **Connection** | People bridging a gap | Inspire tolerance, teamwork | "A customer helped another customer..." |
-| **Creativity** | Novel solution to problem | Inspire innovation, thinking | "We tried X, Y, Z... then discovered..." |
+**Three inspirational plot types:**
 
-**Story structure for product messaging:** character (relatable customer) → problem (emotional) → journey (what they tried, concrete) → solution (how your product helped, specific) → outcome (measurable + emotional).
+| Plot | Core Pattern | When to Use |
+|------|-------------|-------------|
+| **Challenge** | Underdog overcomes obstacles | When you need to inspire persistence, effort, courage |
+| **Connection** | People bridge divides (racial, class, demographic) | When you need to build empathy, teamwork, tolerance |
+| **Creativity** | Someone has an insight that solves a puzzle | When you need to inspire innovation, new thinking |
 
-**Example:**
-> "Sarah ran a 10-person design agency. Her team spent 4 hours every Friday compiling client reports from 5 different tools. She'd tried hiring an intern, building spreadsheets, even a custom tool. Nothing worked. Then she found [Product]. Now reports generate in 10 minutes. Last Friday, her team left at 3pm for the first time in years."
+**Springboard stories:** Stephen Denning at the World Bank couldn't convince the institution to embrace knowledge management with data and arguments. He told a single story: a health worker in Zambia logging onto the CDC website to solve a malaria problem. That one story launched a transformation of the entire organization.
 
-**Spotting stories in the wild:** support tickets (problems + resolutions), sales calls (objections + breakthroughs), user interviews (before/after moments), internal Slack (team wins).
+**Spotting vs. creating:** You don't need to invent stories. The best stories already exist in your organization, among your customers, in your data. Your job is to spot them and retell them.
 
-See [references/stories.md](references/stories.md) when you need to build a narrative—it has the three story plots, the product-story structure, and methods for collecting real stories.
+**The speakers vs. stickers experiment:** After a round of one-minute speeches using statistics, only 5% of listeners remembered a statistic. 63% remembered a story. Stories are 12x more memorable than statistics.
 
-## The Curse of Knowledge
+---
 
-**How it manifests:** jargon your audience doesn't know; skipping context that seems "obvious"; assuming your audience sees what you see; over-abstracting because you know the specifics.
+## The SUCCESs Diagnostic
 
-**Solutions:** test messaging with outsiders (not your team); use concrete language, not abstractions; tell stories, not bullet points; ask "would my mom understand this?"
+When a message isn't working, use this to find the broken principle:
 
-See [references/curse-of-knowledge.md](references/curse-of-knowledge.md) when your own message reads clearly but lands flat on others—it has diagnosis and remedies for shared-context blind spots.
+| Symptom | Likely Broken Principle | Fix |
+|---------|----------------------|-----|
+| "It's too complicated" | Simple | Find Commander's Intent. Cut everything else. |
+| "People tune out immediately" | Unexpected | Lead with what's counterintuitive. Open a gap. |
+| "They nod but forget it next day" | Concrete | Replace abstractions with sensory details and examples. |
+| "They don't believe us" | Credible | Add anti-authorities, Sinatra Test examples, testable credentials. |
+| "They believe but don't care" | Emotional | Make it about one person, not millions. Appeal to identity. |
+| "They care but don't act" | Stories | Give them a mental simulation. Tell a Challenge or Springboard story. |
 
-## Applying SUCCESs to Product
+---
 
-### Landing Pages
-- **Simple:** one clear value proposition above the fold
-- **Unexpected:** counterintuitive claim or statistic
-- **Concrete:** specific outcome ("save 4 hours/week" not "save time")
-- **Credible:** customer logos, specific testimonials
-- **Emotional + Stories:** customer pain point and transformation narrative
+## The Communication Framework
 
-### Product Demos
-- **Simple:** show ONE core workflow, not every feature
-- **Unexpected:** start with the "aha moment", not a tour
-- **Concrete:** use real data, not "Lorem ipsum"
-- **Credible:** show how [specific company] uses it
-- **Emotional + Stories:** "Let me show you what happens when [customer] has this problem..."
+Every communication task maps to SUCCESs:
 
-### Onboarding
-- **Simple:** one action per screen
-- **Unexpected:** delight with a quick win early
-- **Concrete:** show real results, not abstract promises
-- **Credible:** "Join 5,000 teams already using..."
-- **Emotional + Stories:** celebrate first success; "here's how [user] got started..."
+```
+I need my audience to...        Use this principle:
+PAY ATTENTION                   Unexpected (surprise + curiosity gap)
+UNDERSTAND AND REMEMBER         Concrete (sensory, tangible, specific)
+BELIEVE / AGREE                 Credible (authorities, details, Sinatra Test, testable)
+CARE                            Emotional (individual focus, identity, self-interest)
+ACT                             Stories (mental simulation, springboard stories)
+```
 
-See [references/applications.md](references/applications.md) when applying SUCCESs to a specific format—it has element-by-element tables, fill-in templates, and before/after examples for landing pages, demos, onboarding, presentations, email campaigns, internal comms, and documentation. See [references/case-studies.md](references/case-studies.md) for full worked teardowns (JFK's moonshot, the Subway diet, Don't Mess with Texas) when you want to see all six traits operating together in a famous message.
+Simple isn't listed because it's the prerequisite for all of them. If you haven't found the core, none of the other principles can save you.
 
-## Common Mistakes
+---
 
-| Mistake | Why It Fails | Fix |
-|---------|-------------|------|
-| **Burying the lead** | Core message lost in details | Commander's Intent: what's the ONE thing? |
-| **Too abstract** | Nothing to remember | Replace every abstraction with a concrete example |
-| **Feature listing** | No emotional connection | Tell customer stories, show transformations |
-| **Jargon** | Curse of Knowledge | Test with outsiders |
-| **Statistics without context** | Numbers don't stick | Make stats human-scale and relatable |
+## Scope and Limitations
 
-## Quick Diagnostic
+### What This Framework Gets Right
+- The SUCCESs checklist is genuinely diagnostic - identifies WHICH principle is failing
+- Curse of Knowledge concept is universal and immediately useful
+- Works for any communication: pitches, presentations, copy, training, internal memos
+- Evidence-based - most principles backed by research studies
+- The "clinic" format (before/after message comparison) is immediately actionable
 
-The single scoring instrument. Score each trait 1-10, fix the lowest, then re-score:
+### What's Dated or Limited
+- **No digital-native guidance.** Written in 2007, before social media, short-form video, or AI. The principles are timeless, but application to tweets, TikToks, and AI-generated content requires adaptation.
+- **Academic tone in places.** The book itself occasionally violates its own principles by being abstract when discussing research methodology.
+- **Doesn't address channel or format.** Tells you how to make a message sticky, not where to deliver it (Traction) or how to structure a narrative for marketing specifically (StoryBrand).
+- **Weak on visual communication.** The principles apply to visual design but the book provides no specific guidance for it.
+- **Individual message focus.** Doesn't address how sticky messages fit into a larger marketing system, sales funnel, or brand architecture.
 
-| Trait | Question | If weak | Fix |
-|-------|----------|---------|-----|
-| **Simple** | Can I state the core in one sentence? | Too complex | Find the Commander's Intent |
-| **Unexpected** | Would this surprise someone? | Predictable = forgettable | Find the counterintuitive angle |
-| **Concrete** | Can I picture it happening? | Too abstract | Add specific, sensory details |
-| **Credible** | Why should someone believe this? | No credibility | Add proof, examples, Sinatra Test |
-| **Emotional** | Does it make me feel something? | Purely logical | Focus on one person, not statistics |
-| **Stories** | Is there a story? | List of facts | Wrap in character + problem + resolution |
+### The Honest Assessment
+Made to Stick is a **message design toolkit**. It helps you craft individual messages that land. It doesn't help you decide what to say (that's strategy), where to say it (Traction), or how to structure your overall brand narrative (StoryBrand). Think of it as the quality control layer that sits on top of your messaging strategy.
 
-Sum the six scores and band per [Scoring](#scoring) above.
+## Supporting Files
 
-## Further Reading
-
-For the complete framework and research:
-
-- [*"Made to Stick"*](https://www.amazon.com/Made-Stick-Ideas-Survive-Others/dp/1400064287?tag=wondelai00-20) by Chip Heath & Dan Heath
-- [*"Switch"*](https://www.amazon.com/Switch-Change-Things-When-Hard/dp/0385528752?tag=wondelai00-20) by Chip Heath & Dan Heath (companion: how to make change stick)
-
-## About the Authors
-
-**Chip Heath** is a professor at Stanford Graduate School of Business, and **Dan Heath** is a senior fellow at Duke University's CASE center. Together they have written four New York Times bestsellers; *Made to Stick* spent over two years on the list, and its SUCCESs framework is used by educators, marketers, nonprofits, and product teams worldwide.
+- **[frameworks.md](frameworks.md)** - SUCCESs principle deep dives, Message Clinic framework, the Villain Lineup (Curse of Knowledge variants)
+- **[cases.md](cases.md)** - Cases organized by principle: Southwest, Clinton '92, Palm Pilot, Nordstrom, Jane Elliott, Boeing 727, Pam Laffin, Safexpress, Rokia study, Don't Mess with Texas, Jared/Subway, Stephen Denning/World Bank
+- **[examples.md](examples.md)** - SUCCESs audit worksheet, message clinic template, Commander's Intent worksheet, statistic-reframing worksheet, story-spotting interview templates
+- **[integration.md](integration.md)** - Integration and conflicts with StoryBrand, Obviously Awesome, Traction, $100M Offers, Lean Startup, SPIN Selling, Mom Test, Influence, Four Steps
