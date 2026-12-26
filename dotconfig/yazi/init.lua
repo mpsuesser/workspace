@@ -25,7 +25,7 @@ require("bunny"):setup({
 		{ key = "A", path = "~/repos/workspace/dotconfig/aerospace" },
 		{ key = "z", path = "~/repos/workspace/dotconfig/zed" },
 		{ key = "o", path = "~/repos/workspace/dotconfig/opencode" },
-		{ key = "s", path = "~/repos/workspace/dotconfig/agents/skills" },
+		{ key = "s", path = "~/.agents/skills" },
 		{ key = "p", path = "~/repos/workspace/dotconfig/pi" },
     { key = "y", path = "~/repos/workspace/dotconfig/yazi" },
 		{ key = "h", path = "~/repos/opencode-effect-enforcer" },
