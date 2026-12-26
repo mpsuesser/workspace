@@ -1,0 +1,3 @@
+cc-da() {
+	DISABLE_AUTOUPDATER=1 CLAUDE_CODE_DISABLE_AGENT_VIEW=1 CLAUDE_CODE_DISABLE_AUTO_MEMORY=1 claude --model claude-sonnet-5-5 --effort medium "$@"
+}
