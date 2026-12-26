@@ -1,17 +1,8 @@
 {
+  "$schema": "https://opencode.ai/config.json",
   "providers": {
     "openai": {
       "models": {
-        "gpt-6-astra": {
-          "limit": {
-            "input": 272000,
-          },
-        },
-        "gpt-6-astra-fast": {
-          "limit": {
-            "input": 272000,
-          },
-        },
         "gpt-6.1-sol": {
           "limit": {
             "input": 272000,
@@ -49,41 +40,45 @@
           "OPENCODE_BROWSER_RUNTIME": "auto-update"
         }
       },
+      "marcmcp-dev": {
+        "type": "remote",
+        "url": "https://mcp-dev.marcsuesser.com/mcp"
+      },
+      "marcmcp": {
+        "type": "remote",
+        "url": "https://mcp.marcsuesser.com/mcp"
+      },
     },
   },
   "permissions": [
     { "action": "*", "resource": "*", "effect": "allow" },
   ],
+  "commands": {
+    "context-audit": {
+      "description": "Check session overhead, Marcstack discovery, references and Executor health",
+      "template": "Run `python3 ~/.config/opencode/context-audit.py` in the session directory. If Executor is connected, use its search tool with {limit: 1} and report only the total tool count and unavailableApps names, failure codes and recovery actions. Distinguish current registry data from session token estimates. Identify the highest-impact fixes. Read only; leave settings and accounts unchanged.",
+    },
+  },
   "references": {
     "effect": {
       "repository": "Effect-TS/effect",
       "branch": "main",
-      "description": "Effect v4 full source code",
-    },
-    "foldkit": {
-      "repository": "foldkit/foldkit",
-      "branch": "main",
-      "description": "Foldkit full source code",
+      "description": "Effect implementation and tests",
     },
     "alchemy": {
       "repository": "alchemy-run/alchemy-effect",
       "branch": "main",
-      "description": "Alchemy full source code",
-    },
-    "foldkit-docs": {
-      "repository": "mpsuesser/scraped-docs-foldkit",
-      "branch": "main",
-      "description": "Full scraped documentation for Foldkit",
+      "description": "Alchemy implementation and examples",
     },
     "alchemy-docs": {
       "repository": "mpsuesser/scraped-docs-alchemy",
       "branch": "main",
-      "description": "Full scraped documentation for Alchemy",
+      "description": "Alchemy guides and API docs",
     },
     "starred": {
       "repository": "mpsuesser/starred",
       "branch": "master",
-      "description": "A comprehensive list of all repos I've starred on GitHub (in the README.md)"
+      "description": "Search README.md for my GitHub stars",
     },
     "CurationSpace": {
       "path": "/Users/m/repos/CurationSpace",
@@ -97,9 +92,7 @@
     "enfect": {
       "path": "/Users/m/repos/enfect",
     },
-    "editor": {
-      "path": "/Users/m/repos/editor",
-    },
+    "marcstack": "~/repos/marcstack",
     "workspace": {
       "path": "/Users/m/repos/workspace",
     },
@@ -121,23 +114,11 @@
       "repository": "anomalyco/opentui",
       "branch": "main",
     },
-    "interview-me-yap-studio": {
-      "path": "/Users/m/repos/interview-me",
-    },
     "mpsuesser": {
       "path": "/Users/m/repos/mpsuesser",
     },
-    "WriteLikeMe": {
-      "path": "/Users/m/repos/WriteLikeMe",
-    },
     "MarcSuesser.com": {
       "path": "/Users/m/repos/marcsuesser.com",
-    },
-    "Dojo": {
-      "path": "/Users/m/repos/dojo",
-    },
-    "FaradayExchange": {
-      "path": "/Users/m/repos/FaradayExchange",
     },
     "curator": {
       "path": "/Users/m/repos/curator",
@@ -173,8 +154,7 @@
     },
   },
   "experimental": {
-    "disable_paste_summary": true,
-    "image_generate": true,
+    "mcp_apps": true,
   },
   "websearch": {
     "provider": "random"
